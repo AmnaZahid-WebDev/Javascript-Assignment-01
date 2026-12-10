@@ -63,7 +63,7 @@ else if (choice == "autumn") {
             <div class="card">
 
                 <div class="image">
-                    <img src="assets/W3.jpg" alt="Autumn Season">
+                    <img src="Assets/W3.jpg" alt="Autumn Season">
                 </div>
 
                 <div class="content">
